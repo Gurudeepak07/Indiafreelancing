@@ -22,6 +22,8 @@ A full-stack freelancing platform connecting Indian freelancers with employers u
 
 ### 1. Backend Setup
 ```bash
+in .env file
+enter your email and app password for otp verification
 cd backend
 npm install
 # Create a .env file with MONGO_URI and JWT_SECRET (provided)
